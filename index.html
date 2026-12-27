@@ -210,7 +210,7 @@ fbq('track', 'PageView');
     <div class="sp"><b>2</b>Agende a call de 30 minutos com o Jhon</div>
     <div class="sp"><b>3</b>A gente monta a estrutura e liga o tráfego</div>
   </div>
-  <div class="filtro"><h4>Mínimo de US$ 12 mil (≈ R$ 60 mil) em depósitos por mês</h4><p>Como o investimento em tráfego é meu, só entram operações que já fazem esse volume.</p></div>
+  <div class="filtro"><h4>Mínimo de US$ 15 mil (≈ R$ 75 mil) em depósitos por mês</h4><p>Como o investimento em tráfego é meu, só entram operações que já fazem esse volume.</p></div>
   <div class="filtro"><h4>Vagas limitadas: só entram experts que aguentam escala</h4><p>Cada operação recebe estrutura completa e dinheiro de verdade em tráfego. Fechou a vaga do mês, fechou a seleção.</p></div>
   <div class="ctas"><a class="btn" href="#quiz" data-quiz>Garantir minha vaga agora</a></div>
 </div></section>
@@ -219,7 +219,7 @@ fbq('track', 'PageView');
   <h2 class="sh" style="text-align:center;margin:0 auto">Perguntas frequentes</h2>
   <div class="faq">
     <div class="q"><button type="button">Vocês são parceiros da corretora Safirion?</button><div class="a">Sim. Somos parceiros da corretora Safirion.</div></div>
-    <div class="q"><button type="button">Quem paga o tráfego?</button><div class="a">Eu. O investimento em tráfego é da Assessoria Escala, sem teto. Por isso a assessoria é só para operações com no mínimo US$ 12 mil (≈ R$ 60 mil) em depósitos por mês.</div></div>
+    <div class="q"><button type="button">Quem paga o tráfego?</button><div class="a">Eu. O investimento em tráfego é da Assessoria Escala, sem teto. Por isso a assessoria é só para operações com no mínimo US$ 15 mil (≈ R$ 75 mil) em depósitos por mês.</div></div>
     <div class="q"><button type="button">FTD abaixo de R$ 30 é real?</button><div class="a">É o que o print mostra: 775 FTDs a R$ 23,44 em uma operação nossa. É a meta que a gente persegue todo dia, com rastreio, teste e corte diário. O plano para o seu caso sai na call.</div></div>
     <div class="q"><button type="button">Funciona para Trader Rush?</button><div class="a">Sim. A assessoria é feita para operações de opções binárias e Trader Rush.</div></div>
     <div class="q"><button type="button">O que está incluso?</button><div class="a">Investimento ilimitado em tráfego, tráfego pago, criativos, edição de vídeos, criação de aplicativos, contingência e time comercial.</div></div>
@@ -244,14 +244,14 @@ var CAL='https://calendly.com/escalaads/jhondotrafego',PX='1449100090668675';
 var Q=[
 {k:'nicho',s:'Seleção · poucas vagas',t:'Qual é o nicho da sua operação?',o:['Opções binárias','Trader Rush','Outro']},
 {k:'audiencia',t:'Qual é o tamanho da sua audiência?',o:['Até 10 mil','10 mil a 50 mil','50 mil a 200 mil','Mais de 200 mil']},
-{k:'depositos',s:'Mínimo US$ 12 mil por mês',t:'Qual é a média de depósitos por mês da sua operação?',o:['Menos de US$ 12 mil (R$ 60 mil)','US$ 12 mil a 20 mil (R$ 60 mil a 100 mil)','US$ 20 mil a 60 mil (R$ 100 mil a 300 mil)','US$ 60 mil a 100 mil (R$ 300 mil a 500 mil)','Mais de US$ 100 mil (R$ 500 mil)']}];
+{k:'depositos',s:'Mínimo US$ 15 mil por mês',t:'Qual é a média de depósitos por mês da sua operação?',o:['Menos de US$ 15 mil (R$ 75 mil)','US$ 15 mil a 20 mil (R$ 75 mil a 100 mil)','US$ 20 mil a 60 mil (R$ 100 mil a 300 mil)','US$ 60 mil a 100 mil (R$ 300 mil a 500 mil)','Mais de US$ 100 mil (R$ 500 mil)']}];
 var N=Q.length,el=document.getElementById('qz'),box=document.getElementById('qzi'),bar=el.querySelector('.bar i'),R={},p=0,enviado=0;
 function tela(){var q=Q[p];bar.style.width=((p+1)*100/(N+1))+'%';box.innerHTML='';
 if(q.s){var k=document.createElement('div');k.className='ex';k.textContent=q.s;box.appendChild(k);}
 var h=document.createElement('h2');h.textContent=q.t;h.tabIndex=-1;box.appendChild(h);
 q.o.forEach(function(o){var b=document.createElement('button');b.type='button';b.className='op2';b.textContent=o;b.onclick=function(){R[q.k]=o;if(q.k==='depositos'&&/^Menos/.test(o)){naoDeu();return;}if(p+1<N){p++;tela();}else fim();};box.appendChild(b);});
 el.scrollTop=0;h.focus({preventScroll:true});}
-function naoDeu(){bar.style.width='100%';box.innerHTML='<h2>Obrigado pelo interesse!</h2><p>Por enquanto a assessoria é só para operações com no mínimo US$ 12 mil (≈ R$ 60 mil) em depósitos por mês, porque o investimento em tráfego é nosso. Quando a sua operação chegar nesse volume, volta aqui que a gente conversa.</p>';el.scrollTop=0;}
+function naoDeu(){bar.style.width='100%';box.innerHTML='<h2>Obrigado pelo interesse!</h2><p>Por enquanto a assessoria é só para operações com no mínimo US$ 15 mil (≈ R$ 75 mil) em depósitos por mês, porque o investimento em tráfego é nosso. Quando a sua operação chegar nesse volume, volta aqui que a gente conversa.</p>';el.scrollTop=0;}
 function agenda(e){if(e)e.preventDefault();if(window.Calendly)Calendly.initPopupWidget({url:CAL+location.search});else location.href=CAL;}
 function fim(){bar.style.width='100%';
 if(!enviado&&window.fbq){enviado=1;var id='lq_'+Date.now()+'_'+Math.random().toString(36).slice(2,8),d={content_name:'Seleção assessoria FTD',nicho:R.nicho,audiencia:R.audiencia,depositos:R.depositos};
