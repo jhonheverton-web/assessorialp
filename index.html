@@ -253,9 +253,10 @@ function agenda(e){if(e)e.preventDefault();if(window.Calendly)Calendly.initPopup
 function fim(){bar.style.width='100%';
 if(!enviado&&window.fbq){enviado=1;var id='lq_'+Date.now()+'_'+Math.random().toString(36).slice(2,8),d={content_name:'Seleção assessoria FTD',nicho:R.nicho,audiencia:R.audiencia,depositos:R.depositos};
 fbq('trackSingleCustom',PX,'Lead qualificado',d,{eventID:id});fbq('trackSingle',PX,'Lead',d,{eventID:'ld_'+id});}
-box.innerHTML='<div class="ex">Operação aprovada para a call</div><h2>Vamos montar o plano para escalar a sua operação</h2><p>Escolha o melhor horário. São 30 minutos e na call o Jhon monta o plano para escalar a sua operação com FTD abaixo de R$ 30.</p>';
-var c=document.createElement('a');c.href=CAL;c.className='btn';c.textContent='Agendar a call agora';c.onclick=agenda;box.appendChild(c);
-el.scrollTop=0;setTimeout(agenda,700);}
+var u='https://wa.me/5582994304916?text='+encodeURIComponent('Quero escalar minha operação com a Assessoria Escala!\nNicho: '+R.nicho+'\nAudiência: '+R.audiencia+'\nDepósitos/mês: '+R.depositos);
+box.innerHTML='<div class="ex">Operação aprovada</div><h2>Pronto! Abrindo o WhatsApp...</h2><p>É só enviar a mensagem que já está escrita para falar direto com o Jhon.</p>';
+var c=document.createElement('a');c.href=u;c.className='btn';c.textContent='Abrir o WhatsApp';box.appendChild(c);
+el.scrollTop=0;setTimeout(function(){location.href=u;},700);}
 function abre(e){e.preventDefault();p=0;R={};enviado=0;el.classList.add('on');document.body.style.overflow='hidden';tela();}
 function fecha(){el.classList.remove('on');document.body.style.overflow='';}
 document.querySelectorAll('[data-quiz]').forEach(function(a){a.addEventListener('click',abre);});
