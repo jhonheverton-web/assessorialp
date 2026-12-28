@@ -254,13 +254,16 @@ el.scrollTop=0;h.focus({preventScroll:true});}
 function investe(){bar.style.width='90%';box.innerHTML='';var k=document.createElement('div');k.className='ex';k.textContent='Com esse volume eu ainda não consigo investir no seu tráfego';box.appendChild(k);var h=document.createElement('h2');h.textContent='Quanto você está disposto a investir em tráfego por mês para ter resultado?';box.appendChild(h);['R$ 5 mil (mínimo recomendado)','R$ 5 mil a 10 mil','Mais de R$ 10 mil'].forEach(function(o){var b=document.createElement('button');b.type='button';b.className='op2';b.textContent=o;b.onclick=function(){R.invest=o;fim();};box.appendChild(b);});el.scrollTop=0;}
 var DQ=0;function naoDeu(){DQ=1;try{localStorage.setItem('as_dq','1')}catch(e){}el.classList.add('on');document.body.style.overflow='hidden';document.getElementById('qzx').style.display='none';document.getElementById('qzb').style.visibility='hidden';bar.style.width='100%';box.innerHTML='<h2>Obrigado pelo interesse!</h2><p>Por enquanto a assessoria é só para operações com no mínimo US$ 10 mil (≈ R$ 55 mil) em depósitos por mês, porque o investimento em tráfego é nosso. Quando a sua operação chegar nesse volume, volta aqui que a gente conversa.</p>';el.scrollTop=0;}
 function agenda(e){if(e)e.preventDefault();if(window.Calendly)Calendly.initPopupWidget({url:CAL+location.search});else location.href=CAL;}
+function clique(){try{var ck=function(k){var m=document.cookie.match('(?:^|; )'+k+'=([^;]*)');return m?decodeURIComponent(m[1]):''},id=new URLSearchParams(location.search).get('fbclid'),
+d=new URLSearchParams({eid:(Date.now().toString(36)+Math.random().toString(36).slice(2)+'0000').slice(0,20),fbp:ck('_fbp'),fbc:ck('_fbc')||(id?'fb.1.'+Date.now()+'.'+id:''),url:location.origin+location.pathname}),u='https://n8n-7nyi.srv1956981.hstgr.cloud/webhook/sms-clique';
+if(!(navigator.sendBeacon&&navigator.sendBeacon(u,d)))fetch(u,{method:'POST',body:d,mode:'no-cors',keepalive:true})}catch(x){}}
 function fim(){bar.style.width='100%';
 if(!enviado&&window.fbq){enviado=1;var id='lq_'+Date.now()+'_'+Math.random().toString(36).slice(2,8),d={content_name:'Seleção assessoria FTD',nicho:R.nicho,audiencia:R.audiencia,depositos:R.depositos,investimento:R.invest||''};
 /* Lead qualificado agora sai do WhatsApp (n8n 9lPV) */fbq('trackSingle',PX,'Lead',d,{eventID:'ld_'+id});}
 var u='https://wa.me/5582994304916?text='+encodeURIComponent((R.nicho==='Trader Rush'?'Olá, quero escalar minha operação de Trader Rush':'Olá, quero escalar minha operação de opções binárias')+(R.invest?' investindo no tráfego!\nInvestimento: '+R.invest:'!'));
 box.innerHTML='<div class="ex">Operação aprovada</div><h2>Pronto! Abrindo o WhatsApp...</h2><p>É só enviar a mensagem que já está escrita para falar direto com o Jhon.</p>';
 var c=document.createElement('a');c.href=u;c.className='btn';c.textContent='Abrir o WhatsApp';box.appendChild(c);
-el.scrollTop=0;setTimeout(function(){location.href=u;},700);}
+clique();el.scrollTop=0;setTimeout(function(){location.href=u;},700);}
 function abre(e){e.preventDefault();p=0;R={};enviado=0;el.classList.add('on');document.body.style.overflow='hidden';tela();}
 function fecha(){if(DQ)return;el.classList.remove('on');document.body.style.overflow='';}
 document.querySelectorAll('[data-quiz]').forEach(function(a){a.addEventListener('click',abre);});
