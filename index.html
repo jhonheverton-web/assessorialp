@@ -256,7 +256,7 @@ var DQ=0;function naoDeu(){DQ=1;try{localStorage.setItem('as_dq','1')}catch(e){}
 function agenda(e){if(e)e.preventDefault();if(window.Calendly)Calendly.initPopupWidget({url:CAL+location.search});else location.href=CAL;}
 function fim(){bar.style.width='100%';
 if(!enviado&&window.fbq){enviado=1;var id='lq_'+Date.now()+'_'+Math.random().toString(36).slice(2,8),d={content_name:'Seleção assessoria FTD',nicho:R.nicho,audiencia:R.audiencia,depositos:R.depositos,investimento:R.invest||''};
-if(!R.invest)fbq('trackSingleCustom',PX,'Lead qualificado',d,{eventID:id});fbq('trackSingle',PX,'Lead',d,{eventID:'ld_'+id});}
+/* Lead qualificado agora sai do WhatsApp (n8n 9lPV) */fbq('trackSingle',PX,'Lead',d,{eventID:'ld_'+id});}
 var u='https://wa.me/5582994304916?text='+encodeURIComponent((R.nicho==='Trader Rush'?'Olá, quero escalar minha operação de Trader Rush':'Olá, quero escalar minha operação de opções binárias')+(R.invest?' investindo no tráfego!\nInvestimento: '+R.invest:'!'));
 box.innerHTML='<div class="ex">Operação aprovada</div><h2>Pronto! Abrindo o WhatsApp...</h2><p>É só enviar a mensagem que já está escrita para falar direto com o Jhon.</p>';
 var c=document.createElement('a');c.href=u;c.className='btn';c.textContent='Abrir o WhatsApp';box.appendChild(c);
