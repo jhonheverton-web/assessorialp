@@ -28,7 +28,7 @@ nav{display:flex;gap:26px;font-weight:700;font-size:14px;color:var(--mut)}
 nav a:hover{color:#fff}
 .hbtn{background:linear-gradient(180deg,#0c84e4,#0c54cc);padding:10px 18px;border-radius:12px;font-weight:800;font-size:14px}
 @media(max-width:760px){nav,.hbtn{display:none}}
-.brand{font-weight:900;font-size:clamp(44px,11vw,104px);line-height:1;letter-spacing:-1.5px;font-style:italic;color:#fff}.brand span{color:var(--sky)}
+.brand{white-space:nowrap;font-weight:900;font-size:clamp(30px,8.4vw,96px);line-height:1;letter-spacing:-1.5px;font-style:italic;color:#fff}.brand span{color:var(--sky)}
 .hero{position:relative;padding:44px 0 30px;background:radial-gradient(900px 500px at 80% -10%,rgba(12,108,228,.22),transparent 60%),linear-gradient(180deg,#080d1c,var(--bg) 70%)}
 .brand{font-family:Nunito,Mulish,sans-serif;font-weight:900;font-size:clamp(50px,13.5vw,124px);line-height:1;letter-spacing:-1px;font-style:italic;color:#fff}
 .brand span{color:var(--blue2)}
@@ -115,7 +115,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 120px;color:var(--mut);fo
 .pz img{width:100%;height:100%;object-fit:cover;display:block}
 .pz figcaption{position:absolute;left:0;right:0;bottom:0;padding:70px 22px 18px;background:linear-gradient(0deg,rgba(5,7,15,.94),rgba(5,7,15,0));font-weight:900;font-size:clamp(22px,3vw,30px);letter-spacing:-.5px;line-height:1.1}
 @media(max-width:560px){.pz{grid-template-columns:1fr;gap:12px}}
-@media(max-width:560px){header .wrap{height:56px}.hero{padding:28px 0 24px}.brand{font-size:15vw}.pill{font-size:20px;padding:6px 18px;margin-top:10px}.kick{margin-top:22px;font-size:11px;letter-spacing:2px;line-height:1.5}h1{font-size:30px;letter-spacing:-.8px}.brand{font-size:13vw}.lead{font-size:16px}.grid4{grid-template-columns:1fr;gap:12px;margin-top:22px}.c{padding:18px 20px}.big{font-size:42px}.c h3{font-size:28px}.tag{font-size:10px;padding:5px 12px}.checks{flex-direction:column;gap:10px;margin-top:20px;font-size:15px}.ctas{flex-direction:column;margin-top:22px}.ctas .btn{width:100%}section{padding:48px 0}.sh{font-size:26px}.sl{font-size:16px}.feat{gap:12px;margin-top:24px}.f{padding:20px}.steps{gap:12px;margin-top:22px}.sp{padding:18px}.st b{font-size:28px}.q button{font-size:16px;padding:18px 36px 18px 0}.fixed{padding:10px 14px calc(10px + env(safe-area-inset-bottom))}.fixed .btn{padding:15px 20px;font-size:16px}}
+@media(max-width:560px){header .wrap{height:56px}.hero{padding:28px 0 24px}.brand{font-size:15vw}.pill{font-size:20px;padding:6px 18px;margin-top:10px}.kick{margin-top:22px;font-size:11px;letter-spacing:2px;line-height:1.5}h1{font-size:30px;letter-spacing:-.8px}.brand{font-size:8.6vw}.lead{font-size:16px}.grid4{grid-template-columns:1fr;gap:12px;margin-top:22px}.c{padding:18px 20px}.big{font-size:42px}.c h3{font-size:28px}.tag{font-size:10px;padding:5px 12px}.checks{flex-direction:column;gap:10px;margin-top:20px;font-size:15px}.ctas{flex-direction:column;margin-top:22px}.ctas .btn{width:100%}section{padding:48px 0}.sh{font-size:26px}.sl{font-size:16px}.feat{gap:12px;margin-top:24px}.f{padding:20px}.steps{gap:12px;margin-top:22px}.sp{padding:18px}.st b{font-size:28px}.q button{font-size:16px;padding:18px 36px 18px 0}.fixed{padding:10px 14px calc(10px + env(safe-area-inset-bottom))}.fixed .btn{padding:15px 20px;font-size:16px}}
 .logo img{height:36px;width:auto;display:block}.brand img{display:block;width:min(100%,560px);height:auto}
 
 .logo img{height:38px;width:38px;filter:drop-shadow(0 0 8px rgba(60,156,228,.6))}
@@ -180,7 +180,7 @@ fbq('track', 'PageView');
 
 
 <section id="resultado"><div class="wrap">
-  <p class="sl" style="margin:0 0 10px">Print do painel de uma operação nossa.</p>
+  <p class="sl" style="margin:0 0 10px">Print do painel de uma operação nossa, em 15 dias de operação.</p>
   <h2 class="sh">775 FTDs a R$ 23,44 cada: resultado real</h2>
   <figure class="proof"><img src="img/resultados.png" width="547" height="252" alt="Painel real: investimento R$ 18.168, 5.106 leads no Telegram, custo por lead R$ 3,56, 2.372 cadastros, 775 FTDs, custo por FTD R$ 23,44"><figcaption>Print real do painel da Assessoria Escala</figcaption></figure>
     <div class="ctas"><a class="btn" href="#quiz" data-quiz>Quero esse resultado na minha operação</a></div>
@@ -223,7 +223,7 @@ fbq('track', 'PageView');
   <div class="faq">
     <div class="q"><button type="button">Vocês são parceiros da corretora Safirion?</button><div class="a">Sim. Somos parceiros da corretora Safirion.</div></div>
     <div class="q"><button type="button">Quem paga o tráfego?</button><div class="a">Eu. O investimento em tráfego é da Assessoria Escala, sem teto. Por isso a assessoria é só para operações com no mínimo US$ 10 mil (≈ R$ 55 mil) em depósitos por mês. Abaixo disso, você investe no tráfego e a gente roda toda a estrutura.</div></div>
-    <div class="q"><button type="button">FTD abaixo de R$ 30 é real?</button><div class="a">É o que o print mostra: 775 FTDs a R$ 23,44 em uma operação nossa. É a meta que a gente persegue todo dia, com rastreio, teste e corte diário. O plano para o seu caso sai na call.</div></div>
+    <div class="q"><button type="button">FTD abaixo de R$ 30 é real?</button><div class="a">É o que o print mostra: 775 FTDs a R$ 23,44 em 15 dias de operação numa operação nossa. É a meta que a gente persegue todo dia, com rastreio, teste e corte diário. O plano para o seu caso sai na call.</div></div>
     <div class="q"><button type="button">Funciona para Trader Rush?</button><div class="a">Sim. A assessoria é feita para operações de opções binárias e Trader Rush.</div></div>
     <div class="q"><button type="button">O que está incluso?</button><div class="a">Investimento ilimitado em tráfego, tráfego pago, criativos, edição de vídeos, criação de aplicativos, contingência e time comercial.</div></div>
     </div>
