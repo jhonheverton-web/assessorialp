@@ -28,6 +28,7 @@ nav{display:flex;gap:26px;font-weight:700;font-size:14px;color:var(--mut)}
 nav a:hover{color:#fff}
 .hbtn{background:linear-gradient(180deg,#0c84e4,#0c54cc);padding:10px 18px;border-radius:12px;font-weight:800;font-size:14px}
 @media(max-width:760px){nav,.hbtn{display:none}}
+.brand{font-weight:900;font-size:clamp(44px,11vw,104px);line-height:1;letter-spacing:-1.5px;font-style:italic;color:#fff}.brand span{color:var(--sky)}
 .hero{position:relative;padding:44px 0 30px;background:radial-gradient(900px 500px at 80% -10%,rgba(12,108,228,.22),transparent 60%),linear-gradient(180deg,#080d1c,var(--bg) 70%)}
 .brand{font-family:Nunito,Mulish,sans-serif;font-weight:900;font-size:clamp(50px,13.5vw,124px);line-height:1;letter-spacing:-1px;font-style:italic;color:#fff}
 .brand span{color:var(--blue2)}
@@ -114,7 +115,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 120px;color:var(--mut);fo
 .pz img{width:100%;height:100%;object-fit:cover;display:block}
 .pz figcaption{position:absolute;left:0;right:0;bottom:0;padding:70px 22px 18px;background:linear-gradient(0deg,rgba(5,7,15,.94),rgba(5,7,15,0));font-weight:900;font-size:clamp(22px,3vw,30px);letter-spacing:-.5px;line-height:1.1}
 @media(max-width:560px){.pz{grid-template-columns:1fr;gap:12px}}
-@media(max-width:560px){header .wrap{height:56px}.hero{padding:28px 0 24px}.brand{font-size:15vw}.pill{font-size:20px;padding:6px 18px;margin-top:10px}.kick{margin-top:22px;font-size:11px;letter-spacing:2px;line-height:1.5}h1{font-size:30px;letter-spacing:-.8px}.lead{font-size:16px}.grid4{grid-template-columns:1fr;gap:12px;margin-top:22px}.c{padding:18px 20px}.big{font-size:42px}.c h3{font-size:28px}.tag{font-size:10px;padding:5px 12px}.checks{flex-direction:column;gap:10px;margin-top:20px;font-size:15px}.ctas{flex-direction:column;margin-top:22px}.ctas .btn{width:100%}section{padding:48px 0}.sh{font-size:26px}.sl{font-size:16px}.feat{gap:12px;margin-top:24px}.f{padding:20px}.steps{gap:12px;margin-top:22px}.sp{padding:18px}.st b{font-size:28px}.q button{font-size:16px;padding:18px 36px 18px 0}.fixed{padding:10px 14px calc(10px + env(safe-area-inset-bottom))}.fixed .btn{padding:15px 20px;font-size:16px}}
+@media(max-width:560px){header .wrap{height:56px}.hero{padding:28px 0 24px}.brand{font-size:15vw}.pill{font-size:20px;padding:6px 18px;margin-top:10px}.kick{margin-top:22px;font-size:11px;letter-spacing:2px;line-height:1.5}h1{font-size:30px;letter-spacing:-.8px}.brand{font-size:13vw}.lead{font-size:16px}.grid4{grid-template-columns:1fr;gap:12px;margin-top:22px}.c{padding:18px 20px}.big{font-size:42px}.c h3{font-size:28px}.tag{font-size:10px;padding:5px 12px}.checks{flex-direction:column;gap:10px;margin-top:20px;font-size:15px}.ctas{flex-direction:column;margin-top:22px}.ctas .btn{width:100%}section{padding:48px 0}.sh{font-size:26px}.sl{font-size:16px}.feat{gap:12px;margin-top:24px}.f{padding:20px}.steps{gap:12px;margin-top:22px}.sp{padding:18px}.st b{font-size:28px}.q button{font-size:16px;padding:18px 36px 18px 0}.fixed{padding:10px 14px calc(10px + env(safe-area-inset-bottom))}.fixed .btn{padding:15px 20px;font-size:16px}}
 .logo img{height:36px;width:auto;display:block}.brand img{display:block;width:min(100%,560px);height:auto}
 
 .logo img{height:38px;width:38px;filter:drop-shadow(0 0 8px rgba(60,156,228,.6))}
@@ -161,6 +162,7 @@ fbq('track', 'PageView');
 <body>
 <main id="topo">
 <div class="hero"><div class="wrap">
+  <div class="brand">Assessoria <span>Escala</span></div>
   <div class="pill">ASSESSORIA PARA EXPERTS DO MERCADO FINANCEIRO</div>
   <div><span class="parc"><img src="img/safirion.png" alt="Safirion" width="95" height="22">Assessoria parceira da corretora Safirion</span></div>
   <div class="kick">Foco total em escalar a sua operação</div>
